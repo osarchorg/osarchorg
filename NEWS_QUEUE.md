@@ -21,11 +21,10 @@ Review each post and set its publication date when approving it for publication.
 
 ## Next newsletter
 
-**10 of 10 new posts published. The next newsletter is ready to send.** Drafts
-do not count.
+**0 of 10 new posts published.** Drafts do not count.
 
-The last issue included [FreeCAD announces three grants for Q2 2026](content/posts/2026-07-11-freecad-q2-2026-grants-announced.md)
-(11 July 2026). The shared cutoff and ten-post target live in
+The last issue included [FreeCAD now runs in the browser through WebAssembly](content/posts/2026-11-26-freecad-webassembly-browser-port.md)
+(26 November 2026). The shared cutoff and ten-post target live in
 [data/newsletter.toml](data/newsletter.toml).
 
 Check the current count before preparing an issue:
