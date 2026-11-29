@@ -1,9 +1,9 @@
 ---
 title: "Speckle: Which Workflow Would You Hand Off First?"
-date: "2026-11-30 00:00:00"
-lastmod: "2026-11-30 00:00:00"
+date: "2026-11-30 09:07:30"
+lastmod: "2026-11-30 09:07:30"
 slug: "speckle-which-workflow-would-you-hand-off-first"
-draft: true
+draft: false
 type: events
 wordpress_id: "speckle-which-workflow-would-you-hand-off-first-2026"
 description: "Speckle hosts a live roadmap preview and feedback session for BIM and VDC teams on 8 December 2026 at 10:00 AM EST, showing coordination, clash detection and model QA workflows."
