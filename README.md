@@ -193,6 +193,7 @@ name in the post front matter.
 - pystran
 - QCAD
 - Radiance
+- redcolumn
 - Speckle
 - Sverchok
 - ThatOpenPlatform
