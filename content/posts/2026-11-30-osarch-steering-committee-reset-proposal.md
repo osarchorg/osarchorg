@@ -1,9 +1,9 @@
 ---
 title: "OSArch proposes resetting its steering committee with a lazy-consensus trial"
-date: "2026-11-30 00:00:00"
-lastmod: "2026-11-30 00:00:00"
+date: "2026-11-30 09:07:30"
+lastmod: "2026-11-30 09:07:30"
 slug: "osarch-steering-committee-reset-proposal"
-draft: true
+draft: false
 author: "Moult"
 description: "A proposal on the OSArch forum would make the forum's top 25 contributors the steering committee, deciding money, infrastructure, the OSArch name and conduct by lazy consensus in a six-month trial."
 tags: []
