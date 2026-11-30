@@ -184,6 +184,7 @@ name in the post front matter.
 - Ondsel Lens
 - OpenAEC
 - Open CAD Studio
+- Open Frame Studio
 - Open Planner Studio
 - OpenFOAM
 - OpenProject

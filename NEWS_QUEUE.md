@@ -20,6 +20,7 @@ Review each post and set its publication date when approving it for publication.
 | Wanderer CAD brings CAD-style precision drafting tools to Blender | [Read draft](content/posts/2026-11-23-wanderer-cad-blender-precision-drafting.md) |
 | redcolumn: an open-source PDF markup and takeoff tool for construction drawings | [Read draft](content/posts/2026-11-30-redcolumn-open-source-pdf-markup-takeoff.md) |
 | IfcSheet produces drawings and sheets from IFC models in the browser | [Read draft](content/posts/2026-12-01-ifcsheet-drawings-sheets-from-ifc-browser.md) |
+| Open Frame Studio: open-source window frame design with IFC export from the OpenAEC Foundation | [Read draft](content/posts/2026-12-01-open-frame-studio-window-frame-design-ifc.md) |
 
 ## Next newsletter
 
