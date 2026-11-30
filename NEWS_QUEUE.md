@@ -1,6 +1,6 @@
 # News publishing queue
 
-Last reviewed: 30 November 2026. These posts are drafts, not scheduled publications.
+Last reviewed: 1 December 2026. These posts are drafts, not scheduled publications.
 The order below follows their draft dates and does not set a publishing priority.
 Review each post and set its publication date when approving it for publication.
 
@@ -19,6 +19,7 @@ Review each post and set its publication date when approving it for publication.
 | F3D 4.0 viewer adds support for FreeCAD files | [Read draft](content/posts/2026-11-23-f3d-4-0-freecad-file-support.md) |
 | Wanderer CAD brings CAD-style precision drafting tools to Blender | [Read draft](content/posts/2026-11-23-wanderer-cad-blender-precision-drafting.md) |
 | redcolumn: an open-source PDF markup and takeoff tool for construction drawings | [Read draft](content/posts/2026-11-30-redcolumn-open-source-pdf-markup-takeoff.md) |
+| IfcSheet produces drawings and sheets from IFC models in the browser | [Read draft](content/posts/2026-12-01-ifcsheet-drawings-sheets-from-ifc-browser.md) |
 
 ## Next newsletter
 

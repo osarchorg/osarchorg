@@ -174,6 +174,7 @@ name in the post front matter.
 - IFC Georeferencer
 - IFCCAD
 - IFClite
+- IfcSheet
 - IfcOpenShell
 - Inkscape
 - Krita
