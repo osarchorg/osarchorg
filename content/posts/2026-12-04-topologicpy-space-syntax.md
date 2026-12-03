@@ -1,8 +1,9 @@
 ---
 title: "TopologicPy adds space syntax analysis in Python"
-date: "2026-10-20 00:00:00"
+date: "2026-12-04 09:07:40"
+lastmod: "2026-12-04 09:07:40"
 slug: "topologicpy-space-syntax"
-draft: true
+draft: false
 author: "Moult"
 description: "TopologicPy adds visibility, axial, angular and isovist analyses to Python workflows for studying spatial accessibility and comparing designs."
 tags: ["Topologic", "Architecture"]

@@ -1,12 +1,11 @@
 # News publishing queue
 
-Last reviewed: 1 December 2026. These posts are drafts, not scheduled publications.
+Last reviewed: 4 December 2026. These posts are drafts, not scheduled publications.
 The order below follows their draft dates and does not set a publishing priority.
 Review each post and set its publication date when approving it for publication.
 
 | Draft | Source |
 | --- | --- |
-| TopologicPy adds space syntax analysis in Python | [Read draft](content/posts/2026-10-20-topologicpy-space-syntax.md) |
 | OpenSKP brings SketchUp import and export to Blender | [Read draft](content/posts/2026-10-20-blender-openskp.md) |
 | OpenSeesPy framework compares concrete frame retrofit strategies | [Read draft](content/posts/2026-10-20-openseespy-concrete-frame-optimizer.md) |
 | acadrust provides DWG and DXF file handling in Rust | [Read draft](content/posts/2026-10-20-acadrust-dwg-dxf-library.md) |
@@ -24,7 +23,7 @@ Review each post and set its publication date when approving it for publication.
 
 ## Next newsletter
 
-**1 of 10 new posts published.** Drafts do not count.
+**2 of 10 new posts published.** Drafts do not count.
 
 The last issue included [FreeCAD now runs in the browser through WebAssembly](content/posts/2026-11-26-freecad-webassembly-browser-port.md)
 (26 November 2026). The shared cutoff and ten-post target live in
