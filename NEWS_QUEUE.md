@@ -21,6 +21,7 @@ Review each post and set its publication date when approving it for publication.
 | IfcSheet produces drawings and sheets from IFC models in the browser | [Read draft](content/posts/2026-12-01-ifcsheet-drawings-sheets-from-ifc-browser.md) |
 | Open Frame Studio: open-source window frame design with IFC export from the OpenAEC Foundation | [Read draft](content/posts/2026-12-01-open-frame-studio-window-frame-design-ifc.md) |
 | FreeCAD 26.3 released, the first version on a calendar-based schedule | [Read draft](content/posts/2026-12-07-freecad-26-3-released.md) |
+| Rodeo: an AGPL browser CAD and BIM editor that reads IFC, Revit, Archicad and DWG files | [Read draft](content/posts/2026-12-07-rodeo-agpl-browser-cad-bim-editor.md) |
 
 ## Next newsletter
 

@@ -196,6 +196,7 @@ name in the post front matter.
 - QCAD
 - Radiance
 - redcolumn
+- Rodeo
 - Speckle
 - Sverchok
 - ThatOpenPlatform
