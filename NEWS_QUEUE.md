@@ -1,6 +1,6 @@
 # News publishing queue
 
-Last reviewed: 9 December 2026. These posts are drafts, not scheduled publications.
+Last reviewed: 11 December 2026. These posts are drafts, not scheduled publications.
 The order below follows their draft dates and does not set a publishing priority.
 Review each post and set its publication date when approving it for publication.
 
@@ -21,6 +21,7 @@ Review each post and set its publication date when approving it for publication.
 | Open Frame Studio: open-source window frame design with IFC export from the OpenAEC Foundation | [Read draft](content/posts/2026-12-01-open-frame-studio-window-frame-design-ifc.md) |
 | FreeCAD 26.3 released, the first version on a calendar-based schedule | [Read draft](content/posts/2026-12-07-freecad-26-3-released.md) |
 | Rodeo: an AGPL browser CAD and BIM editor that reads IFC, Revit, Archicad and DWG files | [Read draft](content/posts/2026-12-07-rodeo-agpl-browser-cad-bim-editor.md) |
+| That Open Platform opens to the public with usage-based pricing | [Read draft](content/posts/2026-12-11-that-open-platform-public-launch-usage-pricing.md) |
 
 ## Next newsletter
 
