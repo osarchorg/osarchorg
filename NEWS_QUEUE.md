@@ -24,6 +24,7 @@ Review each post and set its publication date when approving it for publication.
 | That Open Platform opens to the public with usage-based pricing | [Read draft](content/posts/2026-12-11-that-open-platform-public-launch-usage-pricing.md) |
 | Open BIM Suite: an LGPL 3D viewer from the OpenAEC Foundation that opens IFC, Revit, Archicad, SketchUp and point clouds | [Read draft](content/posts/2026-12-11-open-bim-suite-lgpl-3d-viewer-openaec.md) |
 | Bonsai BIM: The Living Book, a free CC BY-SA guide to Bonsai | [Read draft](content/posts/2026-12-11-bonsai-bim-living-book-free-guide.md) |
+| ifc2ca updated in IfcOpenShell: structural IFC models run end to end in Code_Aster | [Read draft](content/posts/2026-12-11-ifc2ca-ifcopenshell-code-aster-update.md) |
 
 ## Next newsletter
 
