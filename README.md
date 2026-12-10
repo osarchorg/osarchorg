@@ -183,6 +183,7 @@ name in the post front matter.
 - LibreDWG
 - Ondsel Lens
 - OpenAEC
+- Open BIM Suite
 - Open CAD Studio
 - Open Frame Studio
 - Open Planner Studio

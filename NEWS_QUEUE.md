@@ -22,6 +22,7 @@ Review each post and set its publication date when approving it for publication.
 | FreeCAD 26.3 released, the first version on a calendar-based schedule | [Read draft](content/posts/2026-12-07-freecad-26-3-released.md) |
 | Rodeo: an AGPL browser CAD and BIM editor that reads IFC, Revit, Archicad and DWG files | [Read draft](content/posts/2026-12-07-rodeo-agpl-browser-cad-bim-editor.md) |
 | That Open Platform opens to the public with usage-based pricing | [Read draft](content/posts/2026-12-11-that-open-platform-public-launch-usage-pricing.md) |
+| Open BIM Suite: an LGPL 3D viewer from the OpenAEC Foundation that opens IFC, Revit, Archicad, SketchUp and point clouds | [Read draft](content/posts/2026-12-11-open-bim-suite-lgpl-3d-viewer-openaec.md) |
 
 ## Next newsletter
 
