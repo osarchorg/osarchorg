@@ -23,6 +23,7 @@ Review each post and set its publication date when approving it for publication.
 | Rodeo: an AGPL browser CAD and BIM editor that reads IFC, Revit, Archicad and DWG files | [Read draft](content/posts/2026-12-07-rodeo-agpl-browser-cad-bim-editor.md) |
 | That Open Platform opens to the public with usage-based pricing | [Read draft](content/posts/2026-12-11-that-open-platform-public-launch-usage-pricing.md) |
 | Open BIM Suite: an LGPL 3D viewer from the OpenAEC Foundation that opens IFC, Revit, Archicad, SketchUp and point clouds | [Read draft](content/posts/2026-12-11-open-bim-suite-lgpl-3d-viewer-openaec.md) |
+| Bonsai BIM: The Living Book, a free CC BY-SA guide to Bonsai | [Read draft](content/posts/2026-12-11-bonsai-bim-living-book-free-guide.md) |
 
 ## Next newsletter
 
