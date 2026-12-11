@@ -1,8 +1,9 @@
 ---
 title: "acadrust provides DWG and DXF file handling in Rust"
-date: "2026-10-20 00:00:00"
+date: "2026-12-12 09:07:52"
+lastmod: "2026-12-12 09:07:52"
 slug: "acadrust-dwg-dxf-library"
-draft: true
+draft: false
 author: "Moult"
 description: "acadrust is an MPL-2.0 Rust library for reading, writing and inspecting DWG and DXF files without an installed CAD application."
 tags: ["acadrust", "Architecture", "Structure", "Services", "Construction"]
