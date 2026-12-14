@@ -1,8 +1,9 @@
 ---
 title: "IFCCAD explores an open drawing format built on IFCX"
-date: "2026-10-25 00:00:00"
+date: "2026-12-14 13:38:16"
+lastmod: "2026-12-14 13:38:16"
 slug: "ifccad-open-cad-drawing-format"
-draft: true
+draft: false
 author: "Moult"
 description: "OpenAEC's experimental IFCCAD profile combines an open drawing model, DWG/DXF conversion and a browser explorer, with future links to BIM."
 tags: ["IFCCAD", "OpenAEC", "Architecture", "Construction"]
