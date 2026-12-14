@@ -157,6 +157,7 @@ name in the post front matter.
 - BIMCraft
 - Bonsai
 - BRL-CAD
+- bSDD-Toolkit
 - CAD Sketcher
 - CADBase
 - Castle Game Engine

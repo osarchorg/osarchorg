@@ -24,6 +24,7 @@ Review each post and set its publication date when approving it for publication.
 | Bonsai BIM: The Living Book, a free CC BY-SA guide to Bonsai | [Read draft](content/posts/2026-12-11-bonsai-bim-living-book-free-guide.md) |
 | ifc2ca updated in IfcOpenShell: structural IFC models run end to end in Code_Aster | [Read draft](content/posts/2026-12-11-ifc2ca-ifcopenshell-code-aster-update.md) |
 | ifcnext: an LGPL IFC toolkit in Rust that memory-maps models instead of loading them | [Read draft](content/posts/2026-12-15-ifcnext-lgpl-rust-ifc-toolkit.md) |
+| bSDD-Toolkit becomes a browser app for editing buildingSMART Data Dictionary content | [Read draft](content/posts/2026-12-15-bsdd-toolkit-web-app.md) |
 
 ## Next newsletter
 
