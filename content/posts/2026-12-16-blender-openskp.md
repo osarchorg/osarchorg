@@ -1,8 +1,9 @@
 ---
 title: "OpenSKP brings SketchUp import and export to Blender"
-date: "2026-10-20 00:00:00"
+date: "2026-12-16 09:07:35"
+lastmod: "2026-12-16 09:07:35"
 slug: "blender-openskp"
-draft: true
+draft: false
 author: "Moult"
 description: "OpenSKP Import/Export reads and writes SketchUp files in Blender without the Trimble SDK, keeping components, tags, materials and textures in both directions."
 tags: ["OpenSKP", "Blender", "Architecture"]

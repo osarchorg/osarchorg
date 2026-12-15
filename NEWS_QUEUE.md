@@ -1,12 +1,11 @@
 # News publishing queue
 
-Last reviewed: 15 December 2026. These posts are drafts, not scheduled publications.
+Last reviewed: 16 December 2026. These posts are drafts, not scheduled publications.
 The order below follows their draft dates and does not set a publishing priority.
 Review each post and set its publication date when approving it for publication.
 
 | Draft | Source |
 | --- | --- |
-| OpenSKP brings SketchUp import and export to Blender | [Read draft](content/posts/2026-10-20-blender-openskp.md) |
 | BIMCraft develops a Rust BIM authoring application with IFC exchange | [Read draft](content/posts/2026-10-30-bimcraft-rust-bim-authoring.md) |
 | FreeCAD BIM meetups open development discussions to the community | [Read draft](content/posts/2026-11-03-freecad-bim-meetups.md) |
 | Blender 5.3 released with native 3D Gaussian splat support | [Read draft](content/posts/2026-11-23-blender-5-3-released.md) |
@@ -29,7 +28,7 @@ Review each post and set its publication date when approving it for publication.
 
 ## Next newsletter
 
-**5 of 10 new posts published.** Drafts do not count.
+**6 of 10 new posts published.** Drafts do not count.
 
 The last issue included [FreeCAD now runs in the browser through WebAssembly](content/posts/2026-11-26-freecad-webassembly-browser-port.md)
 (26 November 2026). The shared cutoff and ten-post target live in
