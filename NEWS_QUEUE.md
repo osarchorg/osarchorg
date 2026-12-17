@@ -25,6 +25,7 @@ Review each post and set its publication date when approving it for publication.
 | ifcnext: an LGPL IFC toolkit in Rust that memory-maps models instead of loading them | [Read draft](content/posts/2026-12-15-ifcnext-lgpl-rust-ifc-toolkit.md) |
 | bSDD-Toolkit becomes a browser app for editing buildingSMART Data Dictionary content | [Read draft](content/posts/2026-12-15-bsdd-toolkit-web-app.md) |
 | TrueDraft CAD: an AGPL browser tool for 2D/3D floor plans with DXF, PDF and STL export | [Read draft](content/posts/2026-12-15-truedraft-cad-agpl-browser-floor-plans.md) |
+| Structural CAD Analyzer reviews structural DWG and DXF drawing geometry | [Read draft](content/posts/2026-12-17-structural-cad-analyzer-geometric-review.md) |
 
 ## Next newsletter
 
