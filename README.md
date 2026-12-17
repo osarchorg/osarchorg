@@ -201,6 +201,7 @@ name in the post front matter.
 - redcolumn
 - Rodeo
 - Speckle
+- Structural CAD Analyzer
 - Sverchok
 - ThatOpenPlatform
 - Tissue
