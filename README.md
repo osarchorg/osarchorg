@@ -172,6 +172,7 @@ name in the post front matter.
 - FreeCAD
 - GIMP
 - Godot
+- Hestia
 - Hippo3D
 - IFC Georeferencer
 - IFCCAD
