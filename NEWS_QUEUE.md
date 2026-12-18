@@ -26,6 +26,7 @@ Review each post and set its publication date when approving it for publication.
 | TrueDraft CAD: an AGPL browser tool for 2D/3D floor plans with DXF, PDF and STL export | [Read draft](content/posts/2026-12-15-truedraft-cad-agpl-browser-floor-plans.md) |
 | Bonsai gains interactive editing of road and rail alignments on a development branch | [Read draft](content/posts/2026-12-19-bonsai-interactive-road-rail-alignment-editing.md) |
 | OSArch Community forum moves to Threadbare, an AGPL forum written for it | [Read draft](content/posts/2026-12-19-osarch-forum-moves-to-threadbare.md) |
+| ConstructCraft: a GPL-licensed BIM authoring application in Rust with IFC import and export | [Read draft](content/posts/2026-12-19-constructcraft-gpl-rust-bim-authoring.md) |
 
 ## Next newsletter
 
