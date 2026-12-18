@@ -203,6 +203,7 @@ name in the post front matter.
 - Speckle
 - Sverchok
 - ThatOpenPlatform
+- Threadbare
 - Tissue
 - Topologic
 - TrueDraft CAD
