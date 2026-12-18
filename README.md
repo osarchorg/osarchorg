@@ -155,6 +155,7 @@ name in the post front matter.
 - Archipack
 - BabylonJS
 - BIMCraft
+- bim-skills
 - Bonsai
 - BRL-CAD
 - bSDD-Toolkit

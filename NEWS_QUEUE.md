@@ -29,6 +29,7 @@ Review each post and set its publication date when approving it for publication.
 | ConstructCraft: a GPL-licensed BIM authoring application in Rust with IFC import and export | [Read draft](content/posts/2026-12-19-constructcraft-gpl-rust-bim-authoring.md) |
 | Lapin: an MIT-licensed BIM modeller built natively on the IFC schema | [Read draft](content/posts/2026-12-19-lapin-mit-bim-modeller-native-ifc.md) |
 | Hestia: open-source BIM for residential design that runs in the browser | [Read draft](content/posts/2026-12-19-hestia-open-source-residential-bim-browser.md) |
+| bim-skills: an MIT-licensed collection of AI agent skills for IFC, IDS, BCF and BIM coordination | [Read draft](content/posts/2026-12-19-bim-skills-ai-agent-skills-ifc-ids-bcf.md) |
 
 ## Next newsletter
 
