@@ -182,6 +182,7 @@ name in the post front matter.
 - Inkscape
 - Krita
 - Ladybug Tools
+- Lapin
 - LibreCAD
 - LibreDWG
 - Ondsel Lens

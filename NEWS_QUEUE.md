@@ -27,6 +27,7 @@ Review each post and set its publication date when approving it for publication.
 | Bonsai gains interactive editing of road and rail alignments on a development branch | [Read draft](content/posts/2026-12-19-bonsai-interactive-road-rail-alignment-editing.md) |
 | OSArch Community forum moves to Threadbare, an AGPL forum written for it | [Read draft](content/posts/2026-12-19-osarch-forum-moves-to-threadbare.md) |
 | ConstructCraft: a GPL-licensed BIM authoring application in Rust with IFC import and export | [Read draft](content/posts/2026-12-19-constructcraft-gpl-rust-bim-authoring.md) |
+| Lapin: an MIT-licensed BIM modeller built natively on the IFC schema | [Read draft](content/posts/2026-12-19-lapin-mit-bim-modeller-native-ifc.md) |
 
 ## Next newsletter
 
