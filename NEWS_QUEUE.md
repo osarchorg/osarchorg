@@ -1,6 +1,6 @@
 # News publishing queue
 
-Last reviewed: 18 December 2026. These posts are drafts, not scheduled publications.
+Last reviewed: 19 December 2026. These posts are drafts, not scheduled publications.
 The order below follows their draft dates and does not set a publishing priority.
 Review each post and set its publication date when approving it for publication.
 
@@ -24,6 +24,7 @@ Review each post and set its publication date when approving it for publication.
 | ifcnext: an LGPL IFC toolkit in Rust that memory-maps models instead of loading them | [Read draft](content/posts/2026-12-15-ifcnext-lgpl-rust-ifc-toolkit.md) |
 | bSDD-Toolkit becomes a browser app for editing buildingSMART Data Dictionary content | [Read draft](content/posts/2026-12-15-bsdd-toolkit-web-app.md) |
 | TrueDraft CAD: an AGPL browser tool for 2D/3D floor plans with DXF, PDF and STL export | [Read draft](content/posts/2026-12-15-truedraft-cad-agpl-browser-floor-plans.md) |
+| Bonsai gains interactive editing of road and rail alignments on a development branch | [Read draft](content/posts/2026-12-19-bonsai-interactive-road-rail-alignment-editing.md) |
 
 ## Next newsletter
 
