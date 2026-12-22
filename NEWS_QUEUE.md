@@ -30,6 +30,7 @@ Review each post and set its publication date when approving it for publication.
 | Hestia: open-source BIM for residential design that runs in the browser | [Read draft](content/posts/2026-12-19-hestia-open-source-residential-bim-browser.md) |
 | bim-skills: an MIT-licensed collection of AI agent skills for IFC, IDS, BCF and BIM coordination | [Read draft](content/posts/2026-12-19-bim-skills-ai-agent-skills-ifc-ids-bcf.md) |
 | SAM Scheduler: a GPL-licensed construction scheduler that opens, edits and saves XER files | [Read draft](content/posts/2026-12-23-sam-scheduler-gpl-construction-scheduler-xer.md) |
+| Steerline adds vehicle swept-path analysis to Open CAD Studio | [Read draft](content/posts/2026-12-23-steerline-swept-path-analysis-open-cad-studio.md) |
 
 ## Next newsletter
 
