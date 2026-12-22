@@ -204,6 +204,7 @@ name in the post front matter.
 - Radiance
 - redcolumn
 - Rodeo
+- SAM Scheduler
 - Speckle
 - Sverchok
 - ThatOpenPlatform

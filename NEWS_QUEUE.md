@@ -1,6 +1,6 @@
 # News publishing queue
 
-Last reviewed: 21 December 2026. These posts are drafts, not scheduled publications.
+Last reviewed: 23 December 2026. These posts are drafts, not scheduled publications.
 The order below follows their draft dates and does not set a publishing priority.
 Review each post and set its publication date when approving it for publication.
 
@@ -29,6 +29,7 @@ Review each post and set its publication date when approving it for publication.
 | Lapin: an MIT-licensed BIM modeller built natively on the IFC schema | [Read draft](content/posts/2026-12-19-lapin-mit-bim-modeller-native-ifc.md) |
 | Hestia: open-source BIM for residential design that runs in the browser | [Read draft](content/posts/2026-12-19-hestia-open-source-residential-bim-browser.md) |
 | bim-skills: an MIT-licensed collection of AI agent skills for IFC, IDS, BCF and BIM coordination | [Read draft](content/posts/2026-12-19-bim-skills-ai-agent-skills-ifc-ids-bcf.md) |
+| SAM Scheduler: a GPL-licensed construction scheduler that opens, edits and saves XER files | [Read draft](content/posts/2026-12-23-sam-scheduler-gpl-construction-scheduler-xer.md) |
 
 ## Next newsletter
 
