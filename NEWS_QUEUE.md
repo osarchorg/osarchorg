@@ -31,6 +31,7 @@ Review each post and set its publication date when approving it for publication.
 | bim-skills: an MIT-licensed collection of AI agent skills for IFC, IDS, BCF and BIM coordination | [Read draft](content/posts/2026-12-19-bim-skills-ai-agent-skills-ifc-ids-bcf.md) |
 | SAM Scheduler: a GPL-licensed construction scheduler that opens, edits and saves XER files | [Read draft](content/posts/2026-12-23-sam-scheduler-gpl-construction-scheduler-xer.md) |
 | Steerline adds vehicle swept-path analysis to Open CAD Studio | [Read draft](content/posts/2026-12-23-steerline-swept-path-analysis-open-cad-studio.md) |
+| Manhattan in IFC: an openly licensed 1.7 GB IFC4X3 city model for testing viewers and tools | [Read draft](content/posts/2026-12-23-manhattan-ifc-open-city-model.md) |
 
 ## Next newsletter
 
