@@ -21,6 +21,7 @@ Review each post and set its publication date when approving it for publication.
 | ifcnext: an LGPL IFC toolkit in Rust that memory-maps models instead of loading them | [Read draft](content/posts/2026-12-15-ifcnext-lgpl-rust-ifc-toolkit.md) |
 | bSDD-Toolkit becomes a browser app for editing buildingSMART Data Dictionary content | [Read draft](content/posts/2026-12-15-bsdd-toolkit-web-app.md) |
 | TrueDraft CAD: an AGPL browser tool for 2D/3D floor plans with DXF, PDF and STL export | [Read draft](content/posts/2026-12-15-truedraft-cad-agpl-browser-floor-plans.md) |
+| Structural CAD Analyzer reviews structural DWG and DXF drawing geometry | [Read draft](content/posts/2026-12-17-structural-cad-analyzer-geometric-review.md) |
 | Bonsai gains interactive editing of road and rail alignments on a development branch | [Read draft](content/posts/2026-12-19-bonsai-interactive-road-rail-alignment-editing.md) |
 | OSArch Community forum moves to Threadbare, an AGPL forum written for it | [Read draft](content/posts/2026-12-19-osarch-forum-moves-to-threadbare.md) |
 | ConstructCraft: a GPL-licensed BIM authoring application in Rust with IFC import and export | [Read draft](content/posts/2026-12-19-constructcraft-gpl-rust-bim-authoring.md) |
