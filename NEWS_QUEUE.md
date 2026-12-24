@@ -1,15 +1,11 @@
 # News publishing queue
 
-Last reviewed: 16 December 2026. These posts are drafts, not scheduled publications.
+Last reviewed: 25 December 2026. These posts are drafts, not scheduled publications.
 The order below follows their draft dates and does not set a publishing priority.
 Review each post and set its publication date when approving it for publication.
 
 | Draft | Source |
 | --- | --- |
-| BIMCraft develops a Rust BIM authoring application with IFC exchange | [Read draft](content/posts/2026-10-30-bimcraft-rust-bim-authoring.md) |
-| FreeCAD BIM meetups open development discussions to the community | [Read draft](content/posts/2026-11-03-freecad-bim-meetups.md) |
-| Blender 5.3 released with native 3D Gaussian splat support | [Read draft](content/posts/2026-11-23-blender-5-3-released.md) |
-| CreaBIM publishes a GPL-licensed BIM modeller written in Rust with IFC exchange | [Read draft](content/posts/2026-11-23-creabim-rust-bim-modeller.md) |
 | That Open Engine 3.5 and 3.6 add WebGPU rendering, point clouds and Gaussian splats | [Read draft](content/posts/2026-11-23-that-open-engine-3-5-3-6-webgpu-reality-capture.md) |
 | F3D 4.0 viewer adds support for FreeCAD files | [Read draft](content/posts/2026-11-23-f3d-4-0-freecad-file-support.md) |
 | Wanderer CAD brings CAD-style precision drafting tools to Blender | [Read draft](content/posts/2026-11-23-wanderer-cad-blender-precision-drafting.md) |
@@ -26,10 +22,19 @@ Review each post and set its publication date when approving it for publication.
 | bSDD-Toolkit becomes a browser app for editing buildingSMART Data Dictionary content | [Read draft](content/posts/2026-12-15-bsdd-toolkit-web-app.md) |
 | TrueDraft CAD: an AGPL browser tool for 2D/3D floor plans with DXF, PDF and STL export | [Read draft](content/posts/2026-12-15-truedraft-cad-agpl-browser-floor-plans.md) |
 | Structural CAD Analyzer reviews structural DWG and DXF drawing geometry | [Read draft](content/posts/2026-12-17-structural-cad-analyzer-geometric-review.md) |
+| Bonsai gains interactive editing of road and rail alignments on a development branch | [Read draft](content/posts/2026-12-19-bonsai-interactive-road-rail-alignment-editing.md) |
+| OSArch Community forum moves to Threadbare, an AGPL forum written for it | [Read draft](content/posts/2026-12-19-osarch-forum-moves-to-threadbare.md) |
+| ConstructCraft: a GPL-licensed BIM authoring application in Rust with IFC import and export | [Read draft](content/posts/2026-12-19-constructcraft-gpl-rust-bim-authoring.md) |
+| Lapin: an MIT-licensed BIM modeller built natively on the IFC schema | [Read draft](content/posts/2026-12-19-lapin-mit-bim-modeller-native-ifc.md) |
+| Hestia: open-source BIM for residential design that runs in the browser | [Read draft](content/posts/2026-12-19-hestia-open-source-residential-bim-browser.md) |
+| bim-skills: an MIT-licensed collection of AI agent skills for IFC, IDS, BCF and BIM coordination | [Read draft](content/posts/2026-12-19-bim-skills-ai-agent-skills-ifc-ids-bcf.md) |
+| SAM Scheduler: a GPL-licensed construction scheduler that opens, edits and saves XER files | [Read draft](content/posts/2026-12-23-sam-scheduler-gpl-construction-scheduler-xer.md) |
+| Steerline adds vehicle swept-path analysis to Open CAD Studio | [Read draft](content/posts/2026-12-23-steerline-swept-path-analysis-open-cad-studio.md) |
+| Manhattan in IFC: an openly licensed 1.7 GB IFC4X3 city model for testing viewers and tools | [Read draft](content/posts/2026-12-23-manhattan-ifc-open-city-model.md) |
 
 ## Next newsletter
 
-**6 of 10 new posts published.** Drafts do not count.
+**10 of 10 new posts published.** Drafts do not count.
 
 The last issue included [FreeCAD now runs in the browser through WebAssembly](content/posts/2026-11-26-freecad-webassembly-browser-port.md)
 (26 November 2026). The shared cutoff and ten-post target live in

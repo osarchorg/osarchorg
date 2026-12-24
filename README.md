@@ -155,6 +155,7 @@ name in the post front matter.
 - Archipack
 - BabylonJS
 - BIMCraft
+- bim-skills
 - Bonsai
 - BRL-CAD
 - bSDD-Toolkit
@@ -163,6 +164,7 @@ name in the post front matter.
 - Castle Game Engine
 - CGAL
 - COMPAS
+- ConstructCraft
 - CreaBIM
 - dotbim
 - EnergyPlus
@@ -171,6 +173,7 @@ name in the post front matter.
 - FreeCAD
 - GIMP
 - Godot
+- Hestia
 - Hippo3D
 - IFC Georeferencer
 - IFCCAD
@@ -181,6 +184,7 @@ name in the post front matter.
 - Inkscape
 - Krita
 - Ladybug Tools
+- Lapin
 - LibreCAD
 - LibreDWG
 - Ondsel Lens
@@ -200,10 +204,13 @@ name in the post front matter.
 - Radiance
 - redcolumn
 - Rodeo
+- SAM Scheduler
 - Speckle
+- Steerline
 - Structural CAD Analyzer
 - Sverchok
 - ThatOpenPlatform
+- Threadbare
 - Tissue
 - Topologic
 - TrueDraft CAD

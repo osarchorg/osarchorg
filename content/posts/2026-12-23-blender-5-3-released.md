@@ -1,9 +1,9 @@
 ---
 title: "Blender 5.3 released with native 3D Gaussian splat support"
-date: "2026-11-23 00:00:00"
-lastmod: "2026-11-23 00:00:00"
+date: "2026-12-23 09:08:26"
+lastmod: "2026-12-23 09:08:26"
 slug: "blender-5-3-released"
-draft: true
+draft: false
 author: "Moult"
 description: "Blender 5.3 adds native 3D Gaussian splat import, asset libraries shared as extensions, custom Outliner sorting, and Vulkan as the default backend on Windows and Linux."
 tags: ["Blender", "Architecture"]
