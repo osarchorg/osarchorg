@@ -1,9 +1,9 @@
 ---
 title: "F3D 4.0 viewer adds support for FreeCAD files"
-date: "2026-11-23 00:00:00"
-lastmod: "2026-11-23 00:00:00"
+date: "2026-12-28 09:07:40"
+lastmod: "2026-12-28 09:07:40"
 slug: "f3d-4-0-freecad-file-support"
-draft: true
+draft: false
 author: "Moult"
 description: "F3D 4.0, a free 3D viewer, can open FreeCAD FCStd files on the desktop and in its web viewer, and adds a scene hierarchy widget, an animation bar and video export."
 tags: ["F3D", "FreeCAD"]
