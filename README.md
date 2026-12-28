@@ -205,6 +205,7 @@ name in the post front matter.
 - redcolumn
 - Rodeo
 - SAM Scheduler
+- signage-spec-kit
 - Speckle
 - Steerline
 - Sverchok
