@@ -207,6 +207,7 @@ name in the post front matter.
 - SAM Scheduler
 - Speckle
 - Steerline
+- Structural CAD Analyzer
 - Sverchok
 - ThatOpenPlatform
 - Threadbare
