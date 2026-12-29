@@ -1,12 +1,11 @@
 # News publishing queue
 
-Last reviewed: 28 December 2026. These posts are drafts, not scheduled publications.
+Last reviewed: 30 December 2026. These posts are drafts, not scheduled publications.
 The order below follows their draft dates and does not set a publishing priority.
 Review each post and set its publication date when approving it for publication.
 
 | Draft | Source |
 | --- | --- |
-| That Open Engine 3.5 and 3.6 add WebGPU rendering, point clouds and Gaussian splats | [Read draft](content/posts/2026-11-23-that-open-engine-3-5-3-6-webgpu-reality-capture.md) |
 | Wanderer CAD brings CAD-style precision drafting tools to Blender | [Read draft](content/posts/2026-11-23-wanderer-cad-blender-precision-drafting.md) |
 | redcolumn: an open-source PDF markup and takeoff tool for construction drawings | [Read draft](content/posts/2026-11-30-redcolumn-open-source-pdf-markup-takeoff.md) |
 | IfcSheet produces drawings and sheets from IFC models in the browser | [Read draft](content/posts/2026-12-01-ifcsheet-drawings-sheets-from-ifc-browser.md) |
@@ -32,7 +31,7 @@ Review each post and set its publication date when approving it for publication.
 
 ## Next newsletter
 
-**11 of 10 new posts published.** Drafts do not count.
+**12 of 10 new posts published.** Drafts do not count.
 
 The last issue included [FreeCAD now runs in the browser through WebAssembly](content/posts/2026-11-26-freecad-webassembly-browser-port.md)
 (26 November 2026). The shared cutoff and ten-post target live in
