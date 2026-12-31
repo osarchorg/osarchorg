@@ -1,9 +1,9 @@
 ---
 title: "Wanderer CAD brings CAD-style precision drafting tools to Blender"
-date: "2026-11-23 00:00:00"
-lastmod: "2026-11-23 00:00:00"
+date: "2027-01-01 09:07:29"
+lastmod: "2027-01-01 09:07:29"
 slug: "wanderer-cad-blender-precision-drafting"
-draft: true
+draft: false
 author: "Moult"
 description: "Wanderer CAD is a GPL-licensed Blender add-on with a command line, object snaps and tracking, dimensions, hatches, blocks, layers, sheet layouts and DXF exchange."
 tags: ["Wanderer CAD", "Blender", "Architecture"]
