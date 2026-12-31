@@ -298,6 +298,6 @@ scripts/post_social.py -p linkedin content/posts/YYYY-MM-DD-post-title.md
 Copy the printed text into the OSArch LinkedIn company page post composer, attach
 the printed image path, and use the printed alt text when LinkedIn allows alt
 text entry.
-
+Contributions and news submissions from the global AEC community are welcome via pull requests or the OSArch Community Forum.
 OSArch has stopped using Twitter / X. Do not post there and do not add Twitter /
 X credentials or automation.
