@@ -171,6 +171,7 @@ name in the post front matter.
 - Blender
 - F3D
 - FreeCAD
+- GLB Budget
 - GIMP
 - Godot
 - Hestia
